@@ -12,7 +12,11 @@ public class GitHub_Experiments {
 
     
     public static void main(String[] args) {
+        int i = 0;
         //Wird Schon irgendwie
+        if(i==0){
+            System.out.print("Loel");
+        }
     }
     
 }
