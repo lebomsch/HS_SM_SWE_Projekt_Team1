@@ -34,9 +34,9 @@ public class Spieler {
     public void reiseNach(Ort zielOrt){
         ReiseZiel[] ziele = standort.zeigeReiseZiele();
         for(ReiseZiel i : ziele){
-            if(zielOrt == i.getZiel()){
+            if(zielOrt == i.getZiel_()){
                 standort = zielOrt;
-                Spiel.mehrereTageUberspringen(i.getDistanz); //wie auf Spiel zugreifen?
+                Spiel.mehrereTageUberspringen(i.getDistanz_()); //wie auf Spiel zugreifen?
                 break;
             }
         }
