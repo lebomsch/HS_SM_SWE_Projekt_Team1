@@ -1,0 +1,30 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package javaapplication5;
+
+
+public class Tätigkeit {
+    
+    private String name_;
+    private int lohn_;
+
+    public Tätigkeit(String name, int lohn) {
+        name_ = name;
+        lohn_ = lohn;
+    }
+
+    public String getName() {
+        return name_;
+    }
+
+    public int getLohn() {
+        return lohn_;
+    }
+    
+    public void starteTätigkeit(String name, int lohn, int gold,int tageszaehler){
+        gold= gold+lohn;
+    }
+
+}
